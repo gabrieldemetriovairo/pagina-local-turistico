@@ -1,10 +1,20 @@
 
 
-a{
-    color: red;
-    text-decoration: none;
-    font-size: 16px;
+
+#container{
+ max-width: 1120px;
+ margin: 0 auto;
+ padding: 40px;
+    
 }
 
+.titlepage p{
+    color: brown;
+    margin-bottom: 8px;
+}
+
+.titlepage h1{
+    margin-top: 0;
+}
 
 
