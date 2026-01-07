@@ -73,7 +73,7 @@ body{
 }
 
 /* conta cada li */
-#contentlist ol li {
+#contentlist ol > li {
   counter-increment: item;
 }
 
@@ -87,7 +87,7 @@ body{
   padding-left: 40px;
 }
 
- #titleh3{
+ .titleh3{
  margin: 0 -40px;
  padding-top: 20px;
 }
@@ -107,6 +107,13 @@ body{
 .cardtravel{
     margin-bottom: 60px;
 
+}
+.roxo{
+    color: #591B98 ;
+}
+
+.laranja{
+    color: #E95E10;
 }
 
 
