@@ -3,6 +3,10 @@ body{
     background-color: #F5F4F0;
 }
 
+.fullwidth{
+    margin: 0 -40px;
+}
+
 #container{
  max-width: 1120px;
  margin: 0 auto;
@@ -45,6 +49,63 @@ body{
     margin-top: 0;
    
 }
+
+.cardtravel h3{
+   font-size: 28px;
+   font-weight: bold;
+}
+.subtitle{
+    font-size: 28px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.cardtravel p{
+    margin: 0;
+    
+}
+
+/* remove o número padrão do ol */
+#contentlist ol {
+  list-style: none;
+  padding-left: 0;
+  counter-reset: item;
+}
+
+/* conta cada li */
+#contentlist ol li {
+  counter-increment: item;
+}
+
+/* coloca o número antes do h3 */
+#contentlist ol li h3::before {
+  content: counter(item) ". ";
+  font-weight: bold;
+}
+
+#contentlist ol {
+  padding-left: 40px;
+}
+
+.cardtravel h3{
+ margin: 0 -40px;
+}
+.cardtravel p{
+    margin: 8px -40px;
+}
+.cardtravel span{
+ font-weight: bold;
+ margin: 0 -40px;
+}
+.cardtravel ul{
+    font-weight: bold;
+    margin: 0 -60px;
+    color: #0C51A7;
+    list-style: disc;
+}
+
+
+
 
 
 
