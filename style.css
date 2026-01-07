@@ -87,8 +87,9 @@ body{
   padding-left: 40px;
 }
 
-.cardtravel h3{
+ #titleh3{
  margin: 0 -40px;
+ padding-top: 20px;
 }
 .cardtravel p{
     margin: 8px -40px;
@@ -103,6 +104,11 @@ body{
     color: #0C51A7;
     list-style: disc;
 }
+.cardtravel{
+    margin-bottom: 60px;
+
+}
+
 
 
 
