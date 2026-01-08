@@ -1,6 +1,23 @@
-
+*{
+     font-family: "Open Sans", sans-serif;
+}
 body{
-    background-color: #F5F4F0;
+    background-image: url(assetes/fundo\ do\ projeto.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+h1{
+    font-weight: 36px;
+}
+
+h2{
+ font-weight: 32px;
+}
+
+h3{
+    font-weight: 26px;
 }
 
 .fullwidth{
@@ -8,6 +25,7 @@ body{
 }
 
 #container{
+background-color: bisque;
  max-width: 1120px;
  margin: 0 auto;
  padding: 40px;
@@ -115,6 +133,22 @@ body{
 .laranja{
     color: #E95E10;
 }
+ 
+.divisor {
+  border: none;
+  border-top: 3px solid #D9D9D9;
+  margin: 40px 0;
+}
+
+.descricao{
+    text-align: center;
+}
+
+footer{
+    color: bisque;
+    text-align: center;
+}
+
 
 
 
